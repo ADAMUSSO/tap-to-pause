@@ -1,0 +1,10 @@
+{
+  "uuid": "tap-to-pause@adamusso",
+  "name": "Tap to Pause",
+  "description": "Four-finger tap on the touchpad pauses everything that is playing – music or video in any app (MPRIS). Tap again to resume what was paused.",
+  "shell-version": [
+    "50"
+  ],
+  "url": "https://github.com/ADAMUSSO/tap-to-pause",
+  "version-name": "1.0"
+}
